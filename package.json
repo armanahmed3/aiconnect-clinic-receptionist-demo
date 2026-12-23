@@ -1,0 +1,16 @@
+{
+  "description": "AI receptionist demo built on TensorPass AI Connect: TypeScript, MCP server, streaming tool-call normalisation, prompt-injection guard eval.",
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "aiconnect-clinic-receptionist-demo",
+  "private": true,
+  "scripts": {
+    "eval": "node src/eval.ts",
+    "mcp": "node src/mcp-server.ts",
+    "serve": "python3 -m http.server 8000",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
